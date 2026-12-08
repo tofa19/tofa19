@@ -50,7 +50,7 @@ Fun fact    → I build, break, debug, and rebuild. That is my favourite feedbac
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🎓 SkillStream</h3>
+      <h3>🎓 GRS Learning</h3>
       <p>A production-shaped course platform with storefront, student learning, instructor, admin, B2B organization, and sales-agent experiences.</p>
       <p>
         <img src="https://img.shields.io/badge/Next.js-111827?style=flat-square&logo=next.js&logoColor=white" alt="Next.js" />
