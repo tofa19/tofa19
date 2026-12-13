@@ -1,192 +1,281 @@
 <div align="center">
 
-<img src="https://avatars.githubusercontent.com/u/124283303?v=4" width="130" alt="Toufique Ahamed's avatar" />
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0b1020,40:1e1b4b,75:7c3aed,100:22d3ee&height=260&section=header&text=TOUFIQUE%20AHAMED&fontSize=60&fontColor=ffffff&fontAlign=50&fontAlignY=42&animation=twinkling&stroke=22d3ee&strokeWidth=1&desc=I%20build%20platforms%20people%20actually%20use&descSize=20&descAlign=50&descAlignY=62" width="100%" alt="Toufique Ahamed" />
 
-# Hey there 👋 I'm Toufique Ahamed
+<img src="https://readme-typing-svg.herokuapp.com/?font=JetBrains+Mono&weight=700&size=20&duration=2400&pause=700&color=22D3EE&center=true&vCenter=true&multiline=false&repeat=true&width=780&height=40&lines=%3E+whoami;Full-stack+engineer+%E2%80%94+Next.js+%2B+NestJS+%2B+PostgreSQL;%3E+cat+now.txt;Shipping+IINONE%2C+a+certification-body+CRM+%F0%9F%9B%A1%EF%B8%8F;%3E+ls+~%2Fshipped;GRS+Learning+%F0%9F%8E%93++Certificate+%F0%9F%93%9C;%3E+echo+%24MOTTO;build+%E2%86%92+break+%E2%86%92+debug+%E2%86%92+rebuild" alt="Terminal-style typing intro" />
 
-### Full-stack developer · AI/ML explorer · Compiler & systems enthusiast
+<br />
 
-<p>
-  I build useful software across the stack — from polished web experiences and learning platforms
-  to IoT prototypes, machine-learning experiments, and compilers.
-</p>
-
-<p>
-  <a href="https://github.com/tofa19?tab=repositories"><img src="https://img.shields.io/badge/Explore%20my%20repos-111827?style=for-the-badge&logo=github&logoColor=white" alt="Explore repositories" /></a>
-  <a href="https://www.linkedin.com/in/toufique-ahamed-71402a312"><img src="https://img.shields.io/badge/Let's%20connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:tofa.dev19@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-</p>
-
-<img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&size=20&duration=2800&pause=900&color=00D9FF&center=true&vCenter=true&width=720&lines=Welcome+to+my+corner+of+GitHub;Building+products+that+teach%2C+help%2C+and+scale;Exploring+AI%2C+NLP%2C+IoT%2C+and+compilers;Always+learning.+Always+shipping." alt="Typing introduction" />
-
-![Profile views](https://komarev.com/ghpvc/?username=tofa19&color=00D9FF&style=for-the-badge&label=PROFILE+VIEWS)
+<a href="https://www.linkedin.com/in/toufique-ahamed-71402a312"><img src="https://img.shields.io/badge/-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:toufiqueahamed12@gmail.com"><img src="https://img.shields.io/badge/-toufiqueahamed12@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://github.com/tofa19?tab=repositories"><img src="https://img.shields.io/badge/-Repositories-161b22?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" /></a>
+<img src="https://komarev.com/ghpvc/?username=tofa19&color=7c3aed&style=for-the-badge&label=VISITORS" alt="Visitors" />
 
 </div>
 
-<p align="center">
-  <a href="#-about-me">About</a> ·
-  <a href="#-what-im-building-now">Now</a> ·
-  <a href="#-toolbox">Toolbox</a> ·
-  <a href="#-selected-work">Projects</a> ·
-  <a href="#-github-dashboard">Dashboard</a> ·
-  <a href="#-lets-connect">Connect</a>
-</p>
+<br />
 
----
+<!-- ─────────────────────────── CHOOSE YOUR PATH ─────────────────────────── -->
 
-## 🧑‍💻 About me
+<div align="center">
+
+### 🧭 Choose your path
+
+<sub>Click the one that fits you</sub>
+
+</div>
+
+<details>
+<summary>&nbsp;🧑‍💼&nbsp;&nbsp;<b>I'm hiring or recruiting</b>&nbsp;&nbsp;<sub>(30-second version)</sub></summary>
+<br />
+
+> **Toufique Ahamed:** full-stack engineer and CSE student who ships complete, production-shaped SaaS platforms.
+
+- ✅ Built **GRS Learning**, a multi-role course platform with payments, video, background jobs and RBAC
+- ✅ Built **Certificate**, a certificate issuing and management platform
+- 🚧 Building **IINONE**, a multi-tenant CRM for ISO certification bodies
+- 🧰 Core stack: **TypeScript · Next.js · NestJS · PostgreSQL · Prisma · Redis**
+- 📫 Reach me at **[toufiqueahamed12@gmail.com](mailto:toufiqueahamed12@gmail.com)**
+
+</details>
+
+<details>
+<summary>&nbsp;👩‍💻&nbsp;&nbsp;<b>I'm a developer</b>&nbsp;&nbsp;<sub>(show me the engineering)</sub></summary>
+<br />
+
+Things I care about when I build:
+
+| Principle | What it looks like in my code |
+| --- | --- |
+| 🔒 **Fail closed** | Routes are private unless explicitly opened, and every query is tenant-scoped |
+| 🧩 **Pure domain core** | Business rules live in an I/O-free shared package, tested on their own |
+| 💸 **Money is integers** | Cents, not floats. Writes are atomic, and webhooks are idempotent |
+| 🧵 **Typed end-to-end** | Shared Zod contracts and API types flow straight into the frontend |
+| ⏱️ **Async where it belongs** | Queues and background jobs for reminders, rollups and email |
+
+</details>
+
+<details>
+<summary>&nbsp;🤝&nbsp;&nbsp;<b>I want to collaborate</b>&nbsp;&nbsp;<sub>(let's build something)</sub></summary>
+<br />
+
+I'm open to interesting products, open-source tooling, and anything at the intersection of **web platforms × AI**.
+Send me a short note about the idea at **[toufiqueahamed12@gmail.com](mailto:toufiqueahamed12@gmail.com)**, or message me on [LinkedIn](https://www.linkedin.com/in/toufique-ahamed-71402a312).
+
+</details>
+
+<br />
+
+<!-- ─────────────────────────── MISSION CONTROL ─────────────────────────── -->
+
+## 🛰️ Mission control
+
+<table>
+<tr>
+<td colspan="2">
+
+<h3>🛡️ IINONE &nbsp;<img src="https://img.shields.io/badge/LIVE%20BUILD-in%20progress-22c55e?style=flat-square&labelColor=0b1020" alt="In progress" /></h3>
+
+**A lead-to-certificate CRM for management-system certification bodies.**
+It covers the whole lifecycle: sales pipeline → application review → audit programme → proposals & fees → Stage 1 / Stage 2 audits → technical review → certification decision → surveillance → recertification.
+ISO&nbsp;17021-1 impartiality checks run at every transition.
+
+<img src="https://img.shields.io/badge/Next.js_16-000000?style=flat-square&logo=next.js&logoColor=white" alt="Next.js" />
+<img src="https://img.shields.io/badge/React_19-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+<img src="https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white" alt="NestJS" />
+<img src="https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white" alt="Prisma" />
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+<img src="https://img.shields.io/badge/pnpm_workspaces-F69220?style=flat-square&logo=pnpm&logoColor=white" alt="pnpm" />
+
+<details>
+<summary><b>⚙️ Under the hood</b></summary>
+<br />
 
 ```text
-I’m a CSE student who learns by building — then rebuilding things better.
-
-Focus       → Full-stack development, AI/ML, NLP, compiler design, embedded systems
-Mindset     → Curious, practical, open-source friendly
-Currently   → Turning real product ideas into reliable, end-to-end software
-Fun fact    → I build, break, debug, and rebuild. That is my favourite feedback loop.
+apps/web        Next.js App Router · server actions · zero direct DB access
+apps/api        NestJS · Prisma schema & migrations · session guard on every route
+packages/core   pure domain logic: workflow, manday engine, invoicing, booking, forms
 ```
 
-## 🚀 What I'm building now
+- 🏢 **Multi-tenant:** every query is confined to one certification body
+- 📐 **IAF-rule manday engine** for audit planning
+- 🧾 Proposals, invoicing, pay links and subscriptions
+- 🗓️ Public booking pages and a client portal
+- 📨 Transactional email and PDF generation
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🎓 GRS Learning</h3>
-      <p>A production-shaped course platform with storefront, student learning, instructor, admin, B2B organization, and sales-agent experiences.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Next.js-111827?style=flat-square&logo=next.js&logoColor=white" alt="Next.js" />
-        <img src="https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white" alt="NestJS" />
-        <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-        <img src="https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white" alt="Prisma" />
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🧠 Learning in public</h3>
-      <p>Going deeper into AI, NLP, ethical AI, data mining, compiler design, and the systems that make software dependable.</p>
-      <p><b>Next experiments:</b> better developer tooling, thoughtful automation, and more useful ML-powered products.</p>
-    </td>
-  </tr>
-</table>
+</details>
 
-## 🧰 Toolbox
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=cpp,c,python,java,js,html,css,php,ts,react,nextjs,nestjs,tailwind,arduino,postgres,redis,prisma,docker,git,github,vscode&perline=7" alt="Technology icons" />
-</p>
+<h3>🎓 GRS Learning &nbsp;<img src="https://img.shields.io/badge/SHIPPED-%E2%9C%93-7c3aed?style=flat-square&labelColor=0b1020" alt="Shipped" /></h3>
+
+**A full course-selling platform** with six experiences: storefront, student portal, instructor program, B2B organisations, delivery partners and admin.
+
+<img src="https://img.shields.io/badge/Next.js-000?style=flat-square&logo=next.js&logoColor=white" alt="Next.js" />
+<img src="https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white" alt="NestJS" />
+<img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" alt="Redis" />
+<img src="https://img.shields.io/badge/Stripe-635BFF?style=flat-square&logo=stripe&logoColor=white" alt="Stripe" />
+<img src="https://img.shields.io/badge/Turborepo-EF4444?style=flat-square&logo=turborepo&logoColor=white" alt="Turborepo" />
 
 <details>
-<summary><b>How I use these tools</b></summary>
+<summary><b>⚙️ Under the hood</b></summary>
 <br />
 
-| Area | Tools I reach for |
+- 🗃️ 40-model PostgreSQL schema
+- 🔐 JWT with rotating refresh tokens, argon2id, RBAC
+- 💳 Stripe + PayPal with idempotent webhook fulfilment
+- 🎬 Cloudflare Stream video uploads & signed playback
+- 🐂 BullMQ jobs, Resend email, Twilio SMS
+- 🧾 Shared Zod contracts across API and web
+
+</details>
+
+</td>
+<td width="50%" valign="top">
+
+<h3>📜 Certificate &nbsp;<img src="https://img.shields.io/badge/SHIPPED-%E2%9C%93-7c3aed?style=flat-square&labelColor=0b1020" alt="Shipped" /></h3>
+
+**A certificate platform** for issuing, managing and verifying certificates, so every certificate has a record that can be trusted later.
+
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+<img src="https://img.shields.io/badge/Next.js-000?style=flat-square&logo=next.js&logoColor=white" alt="Next.js" />
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+
+<details>
+<summary><b>⚙️ Under the hood</b></summary>
+<br />
+
+- 🏷️ Certificate issuing and lifecycle management
+- 🖨️ Generated, print-ready certificate documents
+- 🔎 Searchable records for verification
+
+</details>
+
+</td>
+</tr>
+</table>
+
+<p align="center"><sub>🔒 These are private team and client projects. Ask me for a walkthrough or demo.</sub></p>
+
+<!-- ─────────────────────────── ARSENAL ─────────────────────────── -->
+
+## ⚔️ Arsenal
+
+<table align="center">
+<tr>
+<td align="center" width="140"><b>Languages</b></td>
+<td><img src="https://skillicons.dev/icons?i=ts,js,python,cpp,c,java,php&theme=dark" alt="TypeScript, JavaScript, Python, C++, C, Java, PHP" /></td>
+</tr>
+<tr>
+<td align="center"><b>Frontend</b></td>
+<td><img src="https://skillicons.dev/icons?i=nextjs,react,tailwind,html,css&theme=dark" alt="Next.js, React, Tailwind, HTML, CSS" /></td>
+</tr>
+<tr>
+<td align="center"><b>Backend</b></td>
+<td><img src="https://skillicons.dev/icons?i=nestjs,nodejs,postgres,prisma,redis&theme=dark" alt="NestJS, Node.js, PostgreSQL, Prisma, Redis" /></td>
+</tr>
+<tr>
+<td align="center"><b>Tooling</b></td>
+<td><img src="https://skillicons.dev/icons?i=docker,git,github,pnpm,vscode,arduino&theme=dark" alt="Docker, Git, GitHub, pnpm, VS Code, Arduino" /></td>
+</tr>
+</table>
+
+<details>
+<summary><b>🔬 Side quests: AI, systems & hardware</b></summary>
+<br />
+
+| Area | What I've explored |
 | --- | --- |
-| Product engineering | Next.js, React, TypeScript, Tailwind CSS, JavaScript |
-| Backend & data | NestJS, PostgreSQL, Prisma, Redis, REST APIs |
-| AI & research | Python, Jupyter, data mining, NLP, machine learning |
-| Systems & hardware | C, C++, Arduino, IoT prototypes, compiler design |
-| Workflow | Git, GitHub, Docker, VS Code |
+| 🤖 AI / ML | Data mining, NLP, and [ethical AI in recruitment](https://github.com/tofa19/ethical-ai) |
+| 🧮 Compilers | [MiniLang Compiler](https://github.com/tofa19/miniCompiler): lexing, parsing, code generation |
+| 🔌 IoT | [Smart Parking IoT](https://github.com/tofa19/smart_Parking_IoT) with Arduino |
+| 📓 Research | [DMML Project](https://github.com/tofa19/DMML-Project) in Jupyter |
 
 </details>
 
-## ✨ Selected work
+<!-- ─────────────────────────── ARCHIVE ─────────────────────────── -->
+
+## 🗄️ Open-source archive
 
 <table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🌦️ WeatherNow</h3>
-      <p>A JavaScript weather project and one of my most recent public builds.</p>
-      <a href="https://github.com/tofa19/WeatherNow">Open repository →</a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🪪 idgo-frontend</h3>
-      <p>A modern JavaScript frontend experiment focused on building a clean product interface.</p>
-      <a href="https://github.com/tofa19/idgo-frontend">Open repository →</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🅿️ Smart Parking IoT</h3>
-      <p>An embedded-systems project exploring connected parking and real-world automation.</p>
-      <a href="https://github.com/tofa19/smart_Parking_IoT">Open repository →</a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🤖 DMML Project</h3>
-      <p>Data Mining & Machine Learning lab work documented in Jupyter Notebook.</p>
-      <a href="https://github.com/tofa19/DMML-Project">Open repository →</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>⚖️ Ethical AI</h3>
-      <p>Exploring responsible AI ideas for recruitment systems and decision-making.</p>
-      <a href="https://github.com/tofa19/ethical-ai">Open repository →</a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🔖 MiniLang Compiler</h3>
-      <p>A compiler-design project that turns language fundamentals into working code.</p>
-      <a href="https://github.com/tofa19/miniCompiler">Open repository →</a>
-    </td>
-  </tr>
+<tr>
+<td align="center" width="33%"><a href="https://github.com/tofa19/WeatherNow"><b>🌦️ WeatherNow</b></a><br /><sub>Weather app · JavaScript</sub></td>
+<td align="center" width="33%"><a href="https://github.com/tofa19/idgo-frontend"><b>🪪 idgo-frontend</b></a><br /><sub>Product UI · JavaScript</sub></td>
+<td align="center" width="33%"><a href="https://github.com/tofa19/miniCompiler"><b>🔖 MiniLang</b></a><br /><sub>Compiler design</sub></td>
+</tr>
+<tr>
+<td align="center"><a href="https://github.com/tofa19/smart_Parking_IoT"><b>🅿️ Smart Parking</b></a><br /><sub>IoT · Arduino</sub></td>
+<td align="center"><a href="https://github.com/tofa19/ethical-ai"><b>⚖️ Ethical AI</b></a><br /><sub>Responsible ML</sub></td>
+<td align="center"><a href="https://github.com/tofa19/DMML-Project"><b>🤖 DMML</b></a><br /><sub>Data mining · Jupyter</sub></td>
+</tr>
+<tr>
+<td align="center"><a href="https://github.com/tofa19/Python_game"><b>♚ Capture the King</b></a><br /><sub>Strategy game · Python</sub></td>
+<td align="center"><a href="https://github.com/tofa19/FitFusion-Gym"><b>💪 FitFusion Gym</b></a><br /><sub>Interactive site · JS</sub></td>
+<td align="center"><a href="https://github.com/tofa19/Hospital-Management-System"><b>🏥 Hospital MS</b></a><br /><sub>Web application</sub></td>
+</tr>
 </table>
 
-<p align="center">
-  <a href="https://github.com/tofa19?tab=repositories"><img src="https://img.shields.io/badge/See%20all%20public%20repositories-00D9FF?style=for-the-badge&logo=github&logoColor=111827" alt="See all public repositories" /></a>
-</p>
-
 <details>
-<summary><b>More projects from the journey</b></summary>
+<summary><b>🕰️ Where it all started</b></summary>
 <br />
 
-- ♚ [Capture the King](https://github.com/tofa19/Python_game) — Python strategy board game
-- 🧾 [Matrimonial Bio Generator](https://github.com/tofa19/Biodata-form) — HTML-based form project
-- 🧮 [Calculator](https://github.com/tofa19/Calculator) — JavaScript fundamentals project
-- 💪 [FitFusion Gym](https://github.com/tofa19/FitFusion-Gym) — interactive JavaScript web experience
-- 🏥 [Hospital Management System](https://github.com/tofa19/Hospital-Management-System) — web application project
-- 🚚 [Courier Service](https://github.com/tofa19/Courier-Service) — an early Java project
+- 🧮 [Calculator](https://github.com/tofa19/Calculator): JavaScript fundamentals
+- 🧾 [Matrimonial Bio Generator](https://github.com/tofa19/Biodata-form): HTML forms
+- 🚚 [Courier Service](https://github.com/tofa19/Courier-Service): my early Java days
 
 </details>
 
-## 🗺️ Project journey
+<!-- ─────────────────────────── TIMELINE ─────────────────────────── -->
+
+## 🧬 Evolution
 
 ```mermaid
-flowchart LR
-    A[Java & web foundations] --> B[Frontend projects]
-    B --> C[ML, NLP & data mining]
-    C --> D[Compilers & systems]
-    D --> E[IoT prototypes]
-    E --> F[Full-stack product engineering]
-    F --> G[AI-powered experiences]
+%%{init: {'theme':'dark', 'themeVariables': {'primaryColor':'#1e1b4b','primaryTextColor':'#e5e7eb','primaryBorderColor':'#22d3ee','lineColor':'#7c3aed'}}}%%
+timeline
+    title From first commit to production platforms
+    Foundations : Java · HTML/CSS · JavaScript
+    Exploration : ML & data mining · NLP · Ethical AI
+    Low level   : Compiler design · C/C++ · IoT with Arduino
+    Shipping    : 🎓 GRS Learning · 📜 Certificate
+    Now         : 🛡️ IINONE
 ```
 
-## 📊 GitHub dashboard
+<!-- ─────────────────────────── TELEMETRY ─────────────────────────── -->
 
-![GitHub statistics](https://github-readme-stats.vercel.app/api?username=tofa19&show_icons=true&hide_border=true&theme=tokyonight)
-
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=tofa19&layout=compact&hide_border=true&langs_count=8&theme=tokyonight)
-
-![GitHub contribution streak](https://streak-stats.demolab.com?user=tofa19&theme=tokyonight&hide_border=true)
+## 📡 Telemetry
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=tofa19&bg_color=0d1117&color=00d9ff&line=7c3aed&point=ffffff&area=true&hide_border=true" alt="GitHub activity graph" />
+
+<img src="https://github-readme-stats.vercel.app/api?username=tofa19&show_icons=true&hide_border=true&bg_color=0b1020&title_color=22d3ee&icon_color=7c3aed&text_color=e5e7eb&rank_icon=github&include_all_commits=true" height="175" alt="GitHub stats" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tofa19&layout=donut&hide_border=true&langs_count=6&bg_color=0b1020&title_color=22d3ee&text_color=e5e7eb" height="175" alt="Top languages" />
+
+<img src="https://streak-stats.demolab.com?user=tofa19&hide_border=true&background=0b1020&ring=7c3aed&fire=22d3ee&currStreakLabel=22d3ee&sideLabels=e5e7eb&dates=9ca3af&currStreakNum=ffffff&sideNums=ffffff&stroke=1e1b4b" alt="Contribution streak" />
+
 </div>
 
-## 🤝 Let's connect
+<details>
+<summary><b>📈 Expand the contribution graph</b></summary>
+<br />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=tofa19&bg_color=0b1020&color=22d3ee&line=7c3aed&point=ffffff&area=true&area_color=7c3aed&hide_border=true" width="100%" alt="Activity graph" />
+</details>
 
-<p>
-  Have an interesting idea, a thoughtful issue, or a project where software can help? I’d love to hear about it.
-</p>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/toufique-ahamed-71402a312"><img src="https://img.shields.io/badge/LinkedIn-Toufique%20Ahamed-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn profile" /></a>
-  <a href="mailto:toufiqueahamed12@gmail.com"><img src="https://img.shields.io/badge/Email-toufiqueahamed12@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Toufique" /></a>
-  <a href="https://github.com/tofa19"><img src="https://img.shields.io/badge/GitHub-@tofa19-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile" /></a>
-</p>
+<br />
 
 <div align="center">
 
-### Thanks for stopping by ✨
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tofa19/tofa19/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/tofa19/tofa19/output/github-snake.svg" />
+  <img src="https://raw.githubusercontent.com/tofa19/tofa19/output/github-snake-dark.svg" alt="Snake eating my contributions" />
+</picture>
 
-<img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake.svg" alt="Animated contribution graph" />
+<br /><br />
 
-<sub>Built with curiosity, caffeine, and a lot of git commits.</sub>
+<a href="mailto:toufiqueahamed12@gmail.com"><img src="https://img.shields.io/badge/%E2%9C%89%EF%B8%8F_Say_hello-toufiqueahamed12%40gmail.com-7c3aed?style=for-the-badge&labelColor=0b1020" alt="Say hello" /></a>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:22d3ee,50:7c3aed,100:0b1020&height=140&section=footer&text=Thanks%20for%20visiting&fontSize=24&fontColor=ffffff&fontAlignY=70" width="100%" alt="" />
 
 </div>
