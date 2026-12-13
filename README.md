@@ -87,7 +87,7 @@ iinone/
 </picture>
 
 <details>
-<summary><img src="./assets/switch-recruiter-off.svg" width="96%" alt="Recruiter mode switch: click to turn on" /></summary>
+<summary><picture><img src="./assets/switch-recruiter-off.svg" width="96%" alt="Recruiter mode switch: click to turn on" /></picture></summary>
 <img src="./assets/switch-recruiter-on.svg" width="100%" alt="Recruiter mode: on" />
 
 <table>
@@ -121,7 +121,7 @@ iinone/
 </details>
 
 <details>
-<summary><img src="./assets/switch-developer-off.svg" width="96%" alt="Developer mode switch: click to turn on" /></summary>
+<summary><picture><img src="./assets/switch-developer-off.svg" width="96%" alt="Developer mode switch: click to turn on" /></picture></summary>
 <img src="./assets/switch-developer-on.svg" width="100%" alt="Developer mode: on" />
 
 ```ts
@@ -139,7 +139,7 @@ export const principles = {
 </details>
 
 <details>
-<summary><img src="./assets/switch-collab-off.svg" width="96%" alt="Collaborator mode switch: click to turn on" /></summary>
+<summary><picture><img src="./assets/switch-collab-off.svg" width="96%" alt="Collaborator mode switch: click to turn on" /></picture></summary>
 <img src="./assets/switch-collab-on.svg" width="100%" alt="Collaborator mode: on" />
 
 | 💡 I'd love to build | 🤝 How to start |
