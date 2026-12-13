@@ -55,7 +55,7 @@ iinone/
 | 🗃️ **Data** | 40-model PostgreSQL schema with Prisma. Money is stored as integer cents |
 | 🔐 **Auth** | JWT with rotating refresh tokens, argon2id and RBAC |
 | 💳 **Payments** | Stripe and PayPal checkout with idempotent webhook fulfilment |
-| 🎬 **Video** | Cloudflare Stream uploads and signed playback |
+| 🎬 **Video** | Bunny Stream uploads and signed playback |
 | 🐂 **Jobs** | Redis and BullMQ, plus Resend email and Twilio SMS |
 | 🧾 **Contracts** | Zod schemas shared by the API and the web app in a Turborepo |
 
