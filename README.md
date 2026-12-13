@@ -1,37 +1,32 @@
-<!-- ╔══════════════════════════════════════  HERO  ══════════════════════════════════════╗ -->
+<!-- Every component ships in a light and a dark version and follows the visitor's GitHub theme. -->
+
+<!-- ═══════════════════════════════ HERO ═══════════════════════════════ -->
 <div align="center">
 
-<img src="./assets/hero.svg" width="100%" alt="Toufique Ahamed: full-stack engineer building IINONE, shipped GRS Learning and Certificate" />
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" /><img src="./assets/hero-light.svg" width="100%" alt="Toufique Ahamed: full-stack engineer. Building IINONE, shipped GRS Learning and Certificate." /></picture>
 
-<br />
-
-<a href="mailto:toufiqueahamed12@gmail.com"><img src="./assets/btn-email.svg" height="52" alt="Email toufiqueahamed12@gmail.com" /></a>
-<a href="https://www.linkedin.com/in/toufique-ahamed-71402a312"><img src="./assets/btn-linkedin.svg" height="52" alt="Connect on LinkedIn" /></a>
-<a href="https://github.com/tofa19?tab=repositories"><img src="./assets/btn-github.svg" height="52" alt="Browse my repositories" /></a>
-
-<br />
+<a href="mailto:toufiqueahamed12@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-email-dark.svg" /><img src="./assets/btn-email-light.svg" height="50" alt="Email toufiqueahamed12@gmail.com" /></picture></a>
+<a href="https://www.linkedin.com/in/toufique-ahamed-71402a312"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-linkedin-dark.svg" /><img src="./assets/btn-linkedin-light.svg" height="50" alt="Connect on LinkedIn" /></picture></a>
+<a href="https://github.com/tofa19?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-github-dark.svg" /><img src="./assets/btn-github-light.svg" height="50" alt="Browse my repositories" /></picture></a>
 
 <img src="https://komarev.com/ghpvc/?username=tofa19&color=8b5cf6&style=flat-square&label=profile+visits" alt="Profile visits" />
 
 </div>
 
-<img src="./assets/divider.svg" width="100%" alt="" />
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" /><img src="./assets/divider-light.svg" width="100%" alt="" /></picture>
 
-<!-- ╔══════════════════════════════════════  01 · NOW SHIPPING  ══════════════════════════════════════╗ -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/h-now-dark.svg" />
-  <img src="./assets/h-now-light.svg" width="100%" alt="01 — Now shipping: what I am building right now" />
-</picture>
+<!-- ═══════════════════════════════ 01 · NOW SHIPPING ═══════════════════════════════ -->
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/h-now-dark.svg" /><img src="./assets/h-now-light.svg" width="100%" alt="01. Now shipping: what I am building right now" /></picture>
 
-<img src="./assets/card-iinone.svg" width="100%" alt="IINONE: certification-body CRM, in active development" />
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-iinone-dark.svg" /><img src="./assets/card-iinone-light.svg" width="100%" alt="IINONE: certification-body CRM, in active development" /></picture>
 
 <p>
-  <img src="./assets/card-grs.svg" width="49.4%" alt="GRS Learning: full course-selling platform, shipped" />
-  <img src="./assets/card-certificate.svg" width="49.4%" alt="Certificate: certificate management platform, shipped" />
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-grs-dark.svg" /><img src="./assets/card-grs-light.svg" width="49.4%" alt="GRS Learning: full course-selling platform, shipped" /></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-certificate-dark.svg" /><img src="./assets/card-certificate-light.svg" width="49.4%" alt="Certificate: certificate management platform, shipped" /></picture>
 </p>
 
 <details>
-<summary><b>&nbsp;🛡️ Open the IINONE blueprint</b></summary>
+<summary><b>🛡️ IINONE: how it's built</b></summary>
 <br />
 
 ```text
@@ -52,7 +47,7 @@ iinone/
 </details>
 
 <details>
-<summary><b>&nbsp;🎓 Open the GRS Learning blueprint</b></summary>
+<summary><b>🎓 GRS Learning: how it's built</b></summary>
 <br />
 
 | | |
@@ -67,7 +62,7 @@ iinone/
 </details>
 
 <details>
-<summary><b>&nbsp;📜 Open the Certificate blueprint</b></summary>
+<summary><b>📜 Certificate: how it's built</b></summary>
 <br />
 
 - 🏷️ Certificate issuing and lifecycle management
@@ -78,115 +73,58 @@ iinone/
 
 <p align="center"><sub>🔒 These are private team and client projects. Ask me for a live walkthrough.</sub></p>
 
-<img src="./assets/divider.svg" width="100%" alt="" />
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" /><img src="./assets/divider-light.svg" width="100%" alt="" /></picture>
 
-<!-- ╔══════════════════════════════════════  02 · MODES  ══════════════════════════════════════╗ -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/h-modes-dark.svg" />
-  <img src="./assets/h-modes-light.svg" width="100%" alt="02 — Choose your mode: flip a switch, get a different view" />
-</picture>
+<!-- ═══════════════════════════════ 02 · JOURNEY ═══════════════════════════════ -->
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/h-journey-dark.svg" /><img src="./assets/h-journey-light.svg" width="100%" alt="02. The journey: from first commit to production" /></picture>
 
-<details>
-<summary><picture><img src="./assets/switch-recruiter-off.svg" width="96%" alt="Recruiter mode switch: click to turn on" /></picture></summary>
-<img src="./assets/switch-recruiter-on.svg" width="100%" alt="Recruiter mode: on" />
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/journey-dark.svg" /><img src="./assets/journey-light.svg" width="100%" alt="Timeline: Foundations → Exploration → Low level → GRS Learning → Certificate → IINONE (now)" /></picture>
 
-<table>
-<tr>
-<td width="50%" valign="top">
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" /><img src="./assets/divider-light.svg" width="100%" alt="" /></picture>
 
-#### ⚡ In 30 seconds
+<!-- ═══════════════════════════════ 03 · STACK ═══════════════════════════════ -->
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/h-stack-dark.svg" /><img src="./assets/h-stack-light.svg" width="100%" alt="03. Tech arsenal: the tools I ship with" /></picture>
 
-**Full-stack engineer and CSE student** who ships complete, production-shaped SaaS platforms, from database to UI.
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/tech-marquee-dark.svg" /><img src="./assets/tech-marquee-light.svg" width="100%" alt="TypeScript, Next.js, React, NestJS, PostgreSQL, Prisma, Redis, Tailwind CSS, Docker, Zod, Python, C++, C, Java, BullMQ, Stripe, Turborepo, pnpm, Arduino, Jupyter" /></picture>
 
-- 🚧 **IINONE**: multi-tenant CRM for ISO certification bodies
-- ✅ **GRS Learning**: six-portal course platform with payments and video
-- ✅ **Certificate**: certificate issuing and management
-
-</td>
-<td width="50%" valign="top">
-
-#### 🎯 What I bring
-
-- End-to-end ownership: schema → API → UI
-- Secure, multi-tenant architecture
-- Payments, queues, email and integrations
-- Fast learner: AI/ML, compilers, IoT
-
-📫 **[toufiqueahamed12@gmail.com](mailto:toufiqueahamed12@gmail.com)**
-
-</td>
-</tr>
-</table>
-
-</details>
-
-<details>
-<summary><picture><img src="./assets/switch-developer-off.svg" width="96%" alt="Developer mode switch: click to turn on" /></picture></summary>
-<img src="./assets/switch-developer-on.svg" width="100%" alt="Developer mode: on" />
-
-```ts
-// How I build things
-export const principles = {
-  failClosed:   "routes are private until a decorator opens them",
-  tenantScoped: "every query goes through prisma.scoped(tenantId)",
-  pureCore:     "business rules live in an I/O-free package, tested alone",
-  moneyIsInt:   "cents, never floats; webhooks are idempotent",
-  typedE2E:     "API service types flow straight into the frontend",
-  asyncJobs:    "queues for reminders, rollups and email",
-} as const;
-```
-
-</details>
-
-<details>
-<summary><picture><img src="./assets/switch-collab-off.svg" width="96%" alt="Collaborator mode switch: click to turn on" /></picture></summary>
-<img src="./assets/switch-collab-on.svg" width="100%" alt="Collaborator mode: on" />
-
-| 💡 I'd love to build | 🤝 How to start |
-| --- | --- |
-| Products where **web platforms meet AI** | Send a short note about the idea to **[toufiqueahamed12@gmail.com](mailto:toufiqueahamed12@gmail.com)** |
-| Developer tooling and automation | Or message me on **[LinkedIn](https://www.linkedin.com/in/toufique-ahamed-71402a312)** |
-| Open-source projects that need a full-stack hand | Or open an issue on any of my repos |
-
-</details>
-
-<img src="./assets/divider.svg" width="100%" alt="" />
-
-<!-- ╔══════════════════════════════════════  03 · STACK  ══════════════════════════════════════╗ -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/h-stack-dark.svg" />
-  <img src="./assets/h-stack-light.svg" width="100%" alt="03 — Tech arsenal: the tools I ship with" />
-</picture>
-
-<img src="./assets/tech-marquee.svg" width="100%" alt="TypeScript, Next.js, React, NestJS, PostgreSQL, Prisma, Redis, Tailwind CSS, Docker, Zod, Python, C++, C, Java, BullMQ, Stripe, Turborepo, pnpm, Arduino, Jupyter" />
+<p align="center"><sub>👇 Tap any icon to open its docs</sub></p>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,nextjs,react,nestjs,nodejs,postgres,prisma,redis,tailwind,docker,python,cpp,java,arduino,git&perline=15&theme=dark" width="92%" alt="Tech icons" />
+<a href="https://www.typescriptlang.org"><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts&theme=dark" /><img src="https://skillicons.dev/icons?i=ts&theme=light" width="52" alt="TypeScript" /></picture></a>
+<a href="https://nextjs.org"><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nextjs&theme=dark" /><img src="https://skillicons.dev/icons?i=nextjs&theme=light" width="52" alt="Next.js" /></picture></a>
+<a href="https://react.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react&theme=dark" /><img src="https://skillicons.dev/icons?i=react&theme=light" width="52" alt="React" /></picture></a>
+<a href="https://nestjs.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nestjs&theme=dark" /><img src="https://skillicons.dev/icons?i=nestjs&theme=light" width="52" alt="NestJS" /></picture></a>
+<a href="https://nodejs.org"><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nodejs&theme=dark" /><img src="https://skillicons.dev/icons?i=nodejs&theme=light" width="52" alt="Node.js" /></picture></a>
+<a href="https://www.postgresql.org"><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=postgres&theme=dark" /><img src="https://skillicons.dev/icons?i=postgres&theme=light" width="52" alt="PostgreSQL" /></picture></a>
+<a href="https://www.prisma.io"><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=prisma&theme=dark" /><img src="https://skillicons.dev/icons?i=prisma&theme=light" width="52" alt="Prisma" /></picture></a>
+<a href="https://redis.io"><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=redis&theme=dark" /><img src="https://skillicons.dev/icons?i=redis&theme=light" width="52" alt="Redis" /></picture></a>
+<a href="https://tailwindcss.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=tailwind&theme=dark" /><img src="https://skillicons.dev/icons?i=tailwind&theme=light" width="52" alt="Tailwind CSS" /></picture></a>
+<a href="https://www.docker.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=docker&theme=dark" /><img src="https://skillicons.dev/icons?i=docker&theme=light" width="52" alt="Docker" /></picture></a>
+<a href="https://www.python.org"><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python&theme=dark" /><img src="https://skillicons.dev/icons?i=python&theme=light" width="52" alt="Python" /></picture></a>
+<a href="https://isocpp.org"><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=cpp&theme=dark" /><img src="https://skillicons.dev/icons?i=cpp&theme=light" width="52" alt="C++" /></picture></a>
+<a href="https://dev.java"><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java&theme=dark" /><img src="https://skillicons.dev/icons?i=java&theme=light" width="52" alt="Java" /></picture></a>
+<a href="https://www.arduino.cc"><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=arduino&theme=dark" /><img src="https://skillicons.dev/icons?i=arduino&theme=light" width="52" alt="Arduino" /></picture></a>
+<a href="https://git-scm.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=git&theme=dark" /><img src="https://skillicons.dev/icons?i=git&theme=light" width="52" alt="Git" /></picture></a>
 </p>
 
-<img src="./assets/divider.svg" width="100%" alt="" />
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" /><img src="./assets/divider-light.svg" width="100%" alt="" /></picture>
 
-<!-- ╔══════════════════════════════════════  04 · LAB  ══════════════════════════════════════╗ -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/h-lab-dark.svg" />
-  <img src="./assets/h-lab-light.svg" width="100%" alt="04 — Open-source lab: public experiments and side quests" />
-</picture>
+<!-- ═══════════════════════════════ 04 · LAB ═══════════════════════════════ -->
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/h-lab-dark.svg" /><img src="./assets/h-lab-light.svg" width="100%" alt="04. Open-source lab: public experiments and side quests" /></picture>
 
-<table>
-<tr>
-<td align="center" width="33%"><br /><a href="https://github.com/tofa19/miniCompiler"><b>🔖 MiniLang Compiler</b></a><br /><sub>Lexer → parser → codegen</sub><br /><br /></td>
-<td align="center" width="33%"><br /><a href="https://github.com/tofa19/ethical-ai"><b>⚖️ Ethical AI</b></a><br /><sub>Fairer ML for recruitment</sub><br /><br /></td>
-<td align="center" width="33%"><br /><a href="https://github.com/tofa19/smart_Parking_IoT"><b>🅿️ Smart Parking IoT</b></a><br /><sub>Arduino · sensors · automation</sub><br /><br /></td>
-</tr>
-<tr>
-<td align="center"><br /><a href="https://github.com/tofa19/DMML-Project"><b>🤖 DMML Project</b></a><br /><sub>Data mining · Jupyter</sub><br /><br /></td>
-<td align="center"><br /><a href="https://github.com/tofa19/WeatherNow"><b>🌦️ WeatherNow</b></a><br /><sub>Live weather · JavaScript</sub><br /><br /></td>
-<td align="center"><br /><a href="https://github.com/tofa19/idgo-frontend"><b>🪪 idgo-frontend</b></a><br /><sub>Product UI · JavaScript</sub><br /><br /></td>
-</tr>
-</table>
+<p align="center"><sub>👇 Every card is clickable</sub></p>
+
+<p align="center">
+<a href="https://github.com/tofa19/miniCompiler"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/lab-compiler-dark.svg" /><img src="./assets/lab-compiler-light.svg" width="32.6%" alt="MiniLang Compiler" /></picture></a>
+<a href="https://github.com/tofa19/ethical-ai"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/lab-ethical-dark.svg" /><img src="./assets/lab-ethical-light.svg" width="32.6%" alt="Ethical AI" /></picture></a>
+<a href="https://github.com/tofa19/smart_Parking_IoT"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/lab-parking-dark.svg" /><img src="./assets/lab-parking-light.svg" width="32.6%" alt="Smart Parking IoT" /></picture></a>
+<a href="https://github.com/tofa19/DMML-Project"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/lab-dmml-dark.svg" /><img src="./assets/lab-dmml-light.svg" width="32.6%" alt="DMML Project" /></picture></a>
+<a href="https://github.com/tofa19/WeatherNow"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/lab-weather-dark.svg" /><img src="./assets/lab-weather-light.svg" width="32.6%" alt="WeatherNow" /></picture></a>
+<a href="https://github.com/tofa19/idgo-frontend"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/lab-idgo-dark.svg" /><img src="./assets/lab-idgo-light.svg" width="32.6%" alt="idgo-frontend" /></picture></a>
+</p>
 
 <details>
-<summary><b>&nbsp;🕹️ Unlock the archive (6 more)</b></summary>
+<summary><b>🕹️ More from the archive (6 projects)</b></summary>
 <br />
 
 | Project | What it is |
@@ -200,39 +138,44 @@ export const principles = {
 
 </details>
 
-<img src="./assets/divider.svg" width="100%" alt="" />
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" /><img src="./assets/divider-light.svg" width="100%" alt="" /></picture>
 
-<!-- ╔══════════════════════════════════════  05 · TELEMETRY  ══════════════════════════════════════╗ -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/h-telemetry-dark.svg" />
-  <img src="./assets/h-telemetry-light.svg" width="100%" alt="05 — Live telemetry: contributions, streaks and languages" />
-</picture>
+<!-- ═══════════════════════════════ 05 · TELEMETRY ═══════════════════════════════ -->
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/h-telemetry-dark.svg" /><img src="./assets/h-telemetry-light.svg" width="100%" alt="05. Live telemetry: contributions, streaks and languages" /></picture>
 
 <div align="center">
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-rainbow.svg" />
-  <img src="./profile-3d-contrib/profile-green-animate.svg" width="100%" alt="My contributions as a rotating 3D city skyline" />
+  <img src="./profile-3d-contrib/profile-season-animate.svg" width="100%" alt="My contributions as a rotating 3D city skyline" />
 </picture>
 
-<img src="https://github-readme-stats.vercel.app/api?username=tofa19&show_icons=true&hide_border=true&bg_color=0a0e1a&title_color=22d3ee&icon_color=8b5cf6&text_color=e5e7eb&ring_color=8b5cf6&rank_icon=github&include_all_commits=true&border_radius=16" height="170" alt="GitHub stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tofa19&layout=donut&hide_border=true&langs_count=6&bg_color=0a0e1a&title_color=22d3ee&text_color=e5e7eb&border_radius=16" height="170" alt="Top languages" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=tofa19&show_icons=true&hide_border=true&bg_color=0a0e1a&title_color=22d3ee&icon_color=8b5cf6&text_color=e5e7eb&ring_color=8b5cf6&rank_icon=github&include_all_commits=true&border_radius=16" />
+  <img src="https://github-readme-stats.vercel.app/api?username=tofa19&show_icons=true&bg_color=ffffff&border_color=e2e8f0&title_color=0891b2&icon_color=7c3aed&text_color=1e293b&ring_color=7c3aed&rank_icon=github&include_all_commits=true&border_radius=16" height="170" alt="GitHub stats" />
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=tofa19&layout=donut&hide_border=true&langs_count=6&bg_color=0a0e1a&title_color=22d3ee&text_color=e5e7eb&border_radius=16" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tofa19&layout=donut&langs_count=6&bg_color=ffffff&border_color=e2e8f0&title_color=0891b2&text_color=1e293b&border_radius=16" height="170" alt="Top languages" />
+</picture>
 
-<img src="https://streak-stats.demolab.com?user=tofa19&hide_border=true&background=0a0e1a&ring=8b5cf6&fire=22d3ee&currStreakLabel=22d3ee&sideLabels=e5e7eb&dates=94a3b8&currStreakNum=ffffff&sideNums=ffffff&stroke=1e293b&border_radius=16" width="70%" alt="Contribution streak" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=tofa19&hide_border=true&background=0a0e1a&ring=8b5cf6&fire=22d3ee&currStreakLabel=22d3ee&sideLabels=e5e7eb&dates=94a3b8&currStreakNum=ffffff&sideNums=ffffff&stroke=1e293b&border_radius=16" />
+  <img src="https://streak-stats.demolab.com?user=tofa19&background=ffffff&border=e2e8f0&ring=7c3aed&fire=0891b2&currStreakLabel=0891b2&sideLabels=1e293b&dates=64748b&currStreakNum=0f172a&sideNums=0f172a&stroke=e2e8f0&border_radius=16" width="70%" alt="Contribution streak" />
+</picture>
 
 </div>
 
 <details>
-<summary><b>&nbsp;📈 Expand the activity timeline</b></summary>
+<summary><b>📈 Show the activity timeline</b></summary>
 <br />
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=tofa19&bg_color=0a0e1a&color=22d3ee&line=8b5cf6&point=ffffff&area=true&area_color=8b5cf6&hide_border=true&radius=16" width="100%" alt="Activity graph" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=tofa19&bg_color=0a0e1a&color=22d3ee&line=8b5cf6&point=ffffff&area=true&area_color=8b5cf6&hide_border=true&radius=16" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=tofa19&bg_color=ffffff&color=0891b2&line=7c3aed&point=0f172a&area=true&area_color=7c3aed&hide_border=true&radius=16" width="100%" alt="Activity graph" />
+</picture>
 </details>
 
-<img src="./assets/divider.svg" width="100%" alt="" />
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" /><img src="./assets/divider-light.svg" width="100%" alt="" /></picture>
 
-<!-- ╔══════════════════════════════════════  FOOTER  ══════════════════════════════════════╗ -->
-<div align="center">
-
-<a href="mailto:toufiqueahamed12@gmail.com"><img src="./assets/footer.svg" width="100%" alt="Thanks for stopping by — email toufiqueahamed12@gmail.com" /></a>
-
-</div>
+<!-- ═══════════════════════════════ FOOTER ═══════════════════════════════ -->
+<a href="mailto:toufiqueahamed12@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg" /><img src="./assets/footer-light.svg" width="100%" alt="Thanks for stopping by. Email toufiqueahamed12@gmail.com" /></picture></a>
