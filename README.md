@@ -151,8 +151,8 @@ iinone/
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=tofa19&show_icons=true&hide_border=true&bg_color=0a0e1a&title_color=22d3ee&icon_color=8b5cf6&text_color=e5e7eb&ring_color=8b5cf6&rank_icon=github&include_all_commits=true&border_radius=16" />
-  <img src="https://github-readme-stats.vercel.app/api?username=tofa19&show_icons=true&bg_color=ffffff&border_color=e2e8f0&title_color=0891b2&icon_color=7c3aed&text_color=1e293b&ring_color=7c3aed&rank_icon=github&include_all_commits=true&border_radius=16" height="170" alt="GitHub stats" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=tofa19&show_icons=true&hide_border=true&bg_color=0a0e1a&title_color=22d3ee&icon_color=8b5cf6&text_color=e5e7eb&ring_color=8b5cf6&rank_icon=github&border_radius=16" />
+  <img src="https://github-readme-stats.vercel.app/api?username=tofa19&show_icons=true&bg_color=ffffff&border_color=e2e8f0&title_color=0891b2&icon_color=7c3aed&text_color=1e293b&ring_color=7c3aed&rank_icon=github&border_radius=16" height="170" alt="GitHub stats" />
 </picture>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=tofa19&layout=donut&hide_border=true&langs_count=6&bg_color=0a0e1a&title_color=22d3ee&text_color=e5e7eb&border_radius=16" />
