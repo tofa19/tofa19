@@ -166,14 +166,7 @@ iinone/
 
 </div>
 
-<details>
-<summary><b>📈 Show the activity timeline</b></summary>
-<br />
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=tofa19&bg_color=0a0e1a&color=22d3ee&line=8b5cf6&point=ffffff&area=true&area_color=8b5cf6&hide_border=true&radius=16" />
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=tofa19&bg_color=ffffff&color=0891b2&line=7c3aed&point=0f172a&area=true&area_color=7c3aed&hide_border=true&radius=16" width="100%" alt="Activity graph" />
-</picture>
-</details>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./generated/activity-dark.svg" /><img src="./generated/activity-light.svg" width="100%" alt="Contribution activity over the last 31 days" /></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" /><img src="./assets/divider-light.svg" width="100%" alt="" /></picture>
 
