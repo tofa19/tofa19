@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="220" viewBox="0 0 1200 220" fill="none">
+<defs>
+  <linearGradient id="border" x1="0" y1="0" x2="1200" y2="220" gradientUnits="userSpaceOnUse">
+    <stop offset="0" stop-color="#22d3ee"/><stop offset=".5" stop-color="#8b5cf6"/><stop offset="1" stop-color="#f472b6"/>
+    <animateTransform attributeName="gradientTransform" type="rotate" values="0 600 110;360 600 110" dur="12s" repeatCount="indefinite"/>
+  </linearGradient>
+  <linearGradient id="brand" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#22d3ee"/><stop offset=".55" stop-color="#8b5cf6"/><stop offset="1" stop-color="#f472b6"/>
+  </linearGradient>
+  <linearGradient id="shine" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#ffffff" stop-opacity="0"/><stop offset=".5" stop-color="#ffffff" stop-opacity=".09"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></linearGradient>
+  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" stroke="#ffffff" stroke-opacity="0.04"/></pattern>
+  <filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="50"/></filter>
+  <filter id="glow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <clipPath id="card"><rect width="1200" height="220" rx="22"/></clipPath></defs>
+<style>
+  text{font-family:'Segoe UI', Inter, system-ui, -apple-system, Helvetica, Arial, sans-serif}
+  .mono{font-family:'JetBrains Mono', 'Cascadia Code', Consolas, Menlo, 'Courier New', monospace}
+  @keyframes floatA{0%,100%{transform:translate(0,0)}50%{transform:translate(80px,40px)}}
+  @keyframes floatB{0%,100%{transform:translate(0,0)}50%{transform:translate(-90px,-30px)}}
+  @keyframes ping{0%{transform:scale(1);opacity:.9}100%{transform:scale(3.2);opacity:0}}
+  @keyframes blink{0%,100%{opacity:1}50%{opacity:.2}}
+  @keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+  @keyframes spin{to{transform:rotate(360deg)}}
+  .blobA{animation:floatA 14s ease-in-out infinite}
+  .blobB{animation:floatB 18s ease-in-out infinite}
+  .ping{transform-box:fill-box;transform-origin:center;animation:ping 1.8s ease-out infinite}
+  .blink{animation:blink 1.6s ease-in-out infinite}
+  .rise{animation:rise .8s cubic-bezier(.2,.8,.2,1) both}
+  .spin{transform-box:fill-box;transform-origin:center;animation:spin 10s linear infinite}</style>
+<g clip-path="url(#card)">
+  <rect width="1200" height="220" fill="#0a0e1a"/>
+  <g filter="url(#blur)" opacity="0.150">
+    <circle class="blobA" cx="144" cy="33" r="83.6" fill="#8b5cf6"/>
+    <circle class="blobB" cx="1056" cy="209" r="74.80000000000001" fill="#22d3ee"/>
+  </g>
+  <rect width="1200" height="220" fill="url(#grid)"/>
+  
+    <path d="M0 220 L0 150 L0 150.0 L20 152.9 L40 155.7 L60 158.2 L80 160.4 L100 162.1 L120 163.3 L140 163.9 L160 163.9 L180 163.3 L200 162.1 L220 160.4 L240 158.2 L260 155.7 L280 152.9 L300 150.0 L320 147.1 L340 144.3 L360 141.8 L380 139.6 L400 137.9 L420 136.7 L440 136.1 L460 136.1 L480 136.7 L500 137.9 L520 139.6 L540 141.8 L560 144.3 L580 147.1 L600 150.0 L620 152.9 L640 155.7 L660 158.2 L680 160.4 L700 162.1 L720 163.3 L740 163.9 L760 163.9 L780 163.3 L800 162.1 L820 160.4 L840 158.2 L860 155.7 L880 152.9 L900 150.0 L920 147.1 L940 144.3 L960 141.8 L980 139.6 L1000 137.9 L1020 136.7 L1040 136.1 L1060 136.1 L1080 136.7 L1100 137.9 L1120 139.6 L1140 141.8 L1160 144.3 L1180 147.1 L1200 150.0 L1220 152.9 L1240 155.7 L1260 158.2 L1280 160.4 L1300 162.1 L1320 163.3 L1340 163.9 L1360 163.9 L1380 163.3 L1400 162.1 L1420 160.4 L1440 158.2 L1460 155.7 L1480 152.9 L1500 150.0 L1520 147.1 L1540 144.3 L1560 141.8 L1580 139.6 L1600 137.9 L1620 136.7 L1640 136.1 L1660 136.1 L1680 136.7 L1700 137.9 L1720 139.6 L1740 141.8 L1760 144.3 L1780 147.1 L1800 150.0 L1820 152.9 L1840 155.7 L1860 158.2 L1880 160.4 L1900 162.1 L1920 163.3 L1940 163.9 L1960 163.9 L1980 163.3 L2000 162.1 L2020 160.4 L2040 158.2 L2060 155.7 L2080 152.9 L2100 150.0 L2120 147.1 L2140 144.3 L2160 141.8 L2180 139.6 L2200 137.9 L2220 136.7 L2240 136.1 L2260 136.1 L2280 136.7 L2300 137.9 L2320 139.6 L2340 141.8 L2360 144.3 L2380 147.1 L2400 150.0 L2400 220 Z" fill="#8b5cf6" fill-opacity="0.35">
+      <animateTransform attributeName="transform" type="translate" values="0 0;-1200 0" dur="14s" repeatCount="indefinite"/></path>
+<path d="M0 220 L0 165 L0 165.0 L20 170.6 L40 175.6 L60 179.6 L80 182.1 L100 183.0 L120 182.1 L140 179.6 L160 175.6 L180 170.6 L200 165.0 L220 159.4 L240 154.4 L260 150.4 L280 147.9 L300 147.0 L320 147.9 L340 150.4 L360 154.4 L380 159.4 L400 165.0 L420 170.6 L440 175.6 L460 179.6 L480 182.1 L500 183.0 L520 182.1 L540 179.6 L560 175.6 L580 170.6 L600 165.0 L620 159.4 L640 154.4 L660 150.4 L680 147.9 L700 147.0 L720 147.9 L740 150.4 L760 154.4 L780 159.4 L800 165.0 L820 170.6 L840 175.6 L860 179.6 L880 182.1 L900 183.0 L920 182.1 L940 179.6 L960 175.6 L980 170.6 L1000 165.0 L1020 159.4 L1040 154.4 L1060 150.4 L1080 147.9 L1100 147.0 L1120 147.9 L1140 150.4 L1160 154.4 L1180 159.4 L1200 165.0 L1220 170.6 L1240 175.6 L1260 179.6 L1280 182.1 L1300 183.0 L1320 182.1 L1340 179.6 L1360 175.6 L1380 170.6 L1400 165.0 L1420 159.4 L1440 154.4 L1460 150.4 L1480 147.9 L1500 147.0 L1520 147.9 L1540 150.4 L1560 154.4 L1580 159.4 L1600 165.0 L1620 170.6 L1640 175.6 L1660 179.6 L1680 182.1 L1700 183.0 L1720 182.1 L1740 179.6 L1760 175.6 L1780 170.6 L1800 165.0 L1820 159.4 L1840 154.4 L1860 150.4 L1880 147.9 L1900 147.0 L1920 147.9 L1940 150.4 L1960 154.4 L1980 159.4 L2000 165.0 L2020 170.6 L2040 175.6 L2060 179.6 L2080 182.1 L2100 183.0 L2120 182.1 L2140 179.6 L2160 175.6 L2180 170.6 L2200 165.0 L2220 159.4 L2240 154.4 L2260 150.4 L2280 147.9 L2300 147.0 L2320 147.9 L2340 150.4 L2360 154.4 L2380 159.4 L2400 165.0 L2400 220 Z" fill="#22d3ee" fill-opacity="0.25">
+      <animateTransform attributeName="transform" type="translate" values="-1200 0;0 0" dur="10s" repeatCount="indefinite"/></path>
+<path d="M0 220 L0 182 L0 182.0 L20 186.9 L40 190.9 L60 193.4 L80 193.9 L100 192.4 L120 189.1 L140 184.5 L160 179.5 L180 174.9 L200 171.6 L220 170.1 L240 170.6 L260 173.1 L280 177.1 L300 182.0 L320 186.9 L340 190.9 L360 193.4 L380 193.9 L400 192.4 L420 189.1 L440 184.5 L460 179.5 L480 174.9 L500 171.6 L520 170.1 L540 170.6 L560 173.1 L580 177.1 L600 182.0 L620 186.9 L640 190.9 L660 193.4 L680 193.9 L700 192.4 L720 189.1 L740 184.5 L760 179.5 L780 174.9 L800 171.6 L820 170.1 L840 170.6 L860 173.1 L880 177.1 L900 182.0 L920 186.9 L940 190.9 L960 193.4 L980 193.9 L1000 192.4 L1020 189.1 L1040 184.5 L1060 179.5 L1080 174.9 L1100 171.6 L1120 170.1 L1140 170.6 L1160 173.1 L1180 177.1 L1200 182.0 L1220 186.9 L1240 190.9 L1260 193.4 L1280 193.9 L1300 192.4 L1320 189.1 L1340 184.5 L1360 179.5 L1380 174.9 L1400 171.6 L1420 170.1 L1440 170.6 L1460 173.1 L1480 177.1 L1500 182.0 L1520 186.9 L1540 190.9 L1560 193.4 L1580 193.9 L1600 192.4 L1620 189.1 L1640 184.5 L1660 179.5 L1680 174.9 L1700 171.6 L1720 170.1 L1740 170.6 L1760 173.1 L1780 177.1 L1800 182.0 L1820 186.9 L1840 190.9 L1860 193.4 L1880 193.9 L1900 192.4 L1920 189.1 L1940 184.5 L1960 179.5 L1980 174.9 L2000 171.6 L2020 170.1 L2040 170.6 L2060 173.1 L2080 177.1 L2100 182.0 L2120 186.9 L2140 190.9 L2160 193.4 L2180 193.9 L2200 192.4 L2220 189.1 L2240 184.5 L2260 179.5 L2280 174.9 L2300 171.6 L2320 170.1 L2340 170.6 L2360 173.1 L2380 177.1 L2400 182.0 L2400 220 Z" fill="#f472b6" fill-opacity="0.30">
+      <animateTransform attributeName="transform" type="translate" values="0 0;-1200 0" dur="7s" repeatCount="indefinite"/></path>
+    <text x="600" y="78" text-anchor="middle" font-size="34" font-weight="800" letter-spacing="-.5" fill="url(#brand)">Thanks for stopping by</text>
+    <text x="600" y="110" text-anchor="middle" class="mono" font-size="13" letter-spacing="1" fill="#94a3b8">build <tspan fill="#22d3ee">→</tspan> break <tspan fill="#8b5cf6">→</tspan> debug <tspan fill="#f472b6">→</tspan> rebuild<tspan class="blink" fill="#22d3ee"> ▍</tspan></text>
+</g>
+<rect x=".75" y=".75" width="1198.5" height="218.5" rx="21.5" stroke="url(#border)" stroke-opacity=".7" stroke-width="1.5"/>
+</svg>
