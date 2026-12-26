@@ -10,7 +10,7 @@
 <rect x=".75" y=".75" width="1198.5" height="358.5" rx="21.5" fill="#0a0e1a" stroke="url(#border)" stroke-opacity=".7" stroke-width="1.5"/>
 <text x="40" y="48" font-size="22" font-weight="800" fill="#ffffff">Contribution activity</text>
 <text x="40" y="72" class="mono" font-size="12" fill="#94a3b8">last 31 days · updated daily</text>
-<text x="1160" y="48" text-anchor="end" font-size="26" font-weight="800" fill="#22d3ee">136</text>
+<text x="1160" y="48" text-anchor="end" font-size="26" font-weight="800" fill="#22d3ee">135</text>
 <text x="1160" y="72" text-anchor="end" class="mono" font-size="12" fill="#94a3b8">contributions</text>
 <line x1="70" x2="1160" y1="300" y2="300" stroke="#1e293b" stroke-dasharray="0"/>
       <text x="56" y="304" text-anchor="end" class="mono" font-size="11" fill="#94a3b8">0</text>
@@ -22,79 +22,79 @@
       <text x="56" y="161.5" text-anchor="end" class="mono" font-size="11" fill="#94a3b8">21</text>
 <line x1="70" x2="1160" y1="110" y2="110" stroke="#1e293b" stroke-dasharray="4 6"/>
       <text x="56" y="114" text-anchor="end" class="mono" font-size="11" fill="#94a3b8">28</text>
-<text x="70" y="326" text-anchor="middle" class="mono" font-size="11" fill="#94a3b8">Nov 25</text><text x="251.66666666666666" y="326" text-anchor="middle" class="mono" font-size="11" fill="#94a3b8">Nov 30</text><text x="433.3333333333333" y="326" text-anchor="middle" class="mono" font-size="11" fill="#94a3b8">Dec 5</text><text x="615" y="326" text-anchor="middle" class="mono" font-size="11" fill="#94a3b8">Dec 10</text><text x="796.6666666666666" y="326" text-anchor="middle" class="mono" font-size="11" fill="#94a3b8">Dec 15</text><text x="978.3333333333334" y="326" text-anchor="middle" class="mono" font-size="11" fill="#94a3b8">Dec 20</text><text x="1160" y="326" text-anchor="middle" class="mono" font-size="11" fill="#94a3b8">Dec 25</text>
+<text x="70" y="326" text-anchor="middle" class="mono" font-size="11" fill="#94a3b8">Nov 26</text><text x="251.66666666666666" y="326" text-anchor="middle" class="mono" font-size="11" fill="#94a3b8">Dec 1</text><text x="433.3333333333333" y="326" text-anchor="middle" class="mono" font-size="11" fill="#94a3b8">Dec 6</text><text x="615" y="326" text-anchor="middle" class="mono" font-size="11" fill="#94a3b8">Dec 11</text><text x="796.6666666666666" y="326" text-anchor="middle" class="mono" font-size="11" fill="#94a3b8">Dec 16</text><text x="978.3333333333334" y="326" text-anchor="middle" class="mono" font-size="11" fill="#94a3b8">Dec 21</text><text x="1160" y="326" text-anchor="middle" class="mono" font-size="11" fill="#94a3b8">Dec 26</text>
 <g clip-path="url(#reveal)">
-  <path d="M70 286.42857142857144 C76.1 286.4 94.2 288.7 106.3 286.4 C118.4 284.2 130.6 275.1 142.7 272.9 C154.8 270.6 166.9 271.7 179.0 272.9 C191.1 274.0 203.2 278.5 215.3 279.6 C227.4 280.8 239.6 278.5 251.7 279.6 C263.8 280.8 275.9 288.7 288.0 286.4 C300.1 284.2 312.2 268.3 324.3 266.1 C336.4 263.8 348.6 267.2 360.7 272.9 C372.8 278.5 384.9 297.7 397.0 300.0 C409.1 300.0 421.2 286.4 433.3 286.4 C445.4 286.4 457.6 300.0 469.7 300.0 C481.8 298.9 493.9 281.9 506.0 279.6 C518.1 277.4 530.2 293.2 542.3 286.4 C554.4 279.6 566.6 255.9 578.7 238.9 C590.8 222.0 602.9 174.5 615.0 184.6 C627.1 194.8 639.2 280.8 651.3 300.0 C663.4 300.0 675.6 300.0 687.7 300.0 C699.8 276.3 711.9 174.5 724.0 157.5 C736.1 140.5 748.2 177.9 760.3 198.2 C772.4 218.6 784.6 271.7 796.7 279.6 C808.8 287.6 820.9 250.2 833.0 245.7 C845.1 241.2 857.2 248.0 869.3 252.5 C881.4 257.0 893.6 269.5 905.7 272.9 C917.8 276.3 929.9 274.0 942.0 272.9 C954.1 271.7 966.2 269.5 978.3 266.1 C990.4 262.7 1002.6 246.8 1014.7 252.5 C1026.8 258.2 1038.9 292.1 1051.0 300.0 C1063.1 300.0 1075.2 300.0 1087.3 300.0 C1099.4 300.0 1111.6 300.0 1123.7 300.0 C1135.8 300.0 1153.9 300.0 1160.0 300.0 L1160 300 L70 300 Z" fill="url(#fill)"/>
-  <path d="M70 286.42857142857144 C76.1 286.4 94.2 288.7 106.3 286.4 C118.4 284.2 130.6 275.1 142.7 272.9 C154.8 270.6 166.9 271.7 179.0 272.9 C191.1 274.0 203.2 278.5 215.3 279.6 C227.4 280.8 239.6 278.5 251.7 279.6 C263.8 280.8 275.9 288.7 288.0 286.4 C300.1 284.2 312.2 268.3 324.3 266.1 C336.4 263.8 348.6 267.2 360.7 272.9 C372.8 278.5 384.9 297.7 397.0 300.0 C409.1 300.0 421.2 286.4 433.3 286.4 C445.4 286.4 457.6 300.0 469.7 300.0 C481.8 298.9 493.9 281.9 506.0 279.6 C518.1 277.4 530.2 293.2 542.3 286.4 C554.4 279.6 566.6 255.9 578.7 238.9 C590.8 222.0 602.9 174.5 615.0 184.6 C627.1 194.8 639.2 280.8 651.3 300.0 C663.4 300.0 675.6 300.0 687.7 300.0 C699.8 276.3 711.9 174.5 724.0 157.5 C736.1 140.5 748.2 177.9 760.3 198.2 C772.4 218.6 784.6 271.7 796.7 279.6 C808.8 287.6 820.9 250.2 833.0 245.7 C845.1 241.2 857.2 248.0 869.3 252.5 C881.4 257.0 893.6 269.5 905.7 272.9 C917.8 276.3 929.9 274.0 942.0 272.9 C954.1 271.7 966.2 269.5 978.3 266.1 C990.4 262.7 1002.6 246.8 1014.7 252.5 C1026.8 258.2 1038.9 292.1 1051.0 300.0 C1063.1 300.0 1075.2 300.0 1087.3 300.0 C1099.4 300.0 1111.6 300.0 1123.7 300.0 C1135.8 300.0 1153.9 300.0 1160.0 300.0" stroke="url(#stroke)" stroke-width="3.5" stroke-linecap="round" filter="url(#glow)"/>
+  <path d="M70 286.42857142857144 C76.1 284.2 94.2 275.1 106.3 272.9 C118.4 270.6 130.6 271.7 142.7 272.9 C154.8 274.0 166.9 278.5 179.0 279.6 C191.1 280.8 203.2 278.5 215.3 279.6 C227.4 280.8 239.6 288.7 251.7 286.4 C263.8 284.2 275.9 268.3 288.0 266.1 C300.1 263.8 312.2 267.2 324.3 272.9 C336.4 278.5 348.6 297.7 360.7 300.0 C372.8 300.0 384.9 286.4 397.0 286.4 C409.1 286.4 421.2 300.0 433.3 300.0 C445.4 298.9 457.6 281.9 469.7 279.6 C481.8 277.4 493.9 293.2 506.0 286.4 C518.1 279.6 530.2 255.9 542.3 238.9 C554.4 222.0 566.6 174.5 578.7 184.6 C590.8 194.8 602.9 280.8 615.0 300.0 C627.1 300.0 639.2 300.0 651.3 300.0 C663.4 276.3 675.6 174.5 687.7 157.5 C699.8 140.5 711.9 177.9 724.0 198.2 C736.1 218.6 748.2 271.7 760.3 279.6 C772.4 287.6 784.6 250.2 796.7 245.7 C808.8 241.2 820.9 248.0 833.0 252.5 C845.1 257.0 857.2 269.5 869.3 272.9 C881.4 276.3 893.6 274.0 905.7 272.9 C917.8 271.7 929.9 269.5 942.0 266.1 C954.1 262.7 966.2 246.8 978.3 252.5 C990.4 258.2 1002.6 292.1 1014.7 300.0 C1026.8 300.0 1038.9 300.0 1051.0 300.0 C1063.1 300.0 1075.2 300.0 1087.3 300.0 C1099.4 298.9 1111.6 293.2 1123.7 293.2 C1135.8 293.2 1153.9 298.9 1160.0 300.0 L1160 300 L70 300 Z" fill="url(#fill)"/>
+  <path d="M70 286.42857142857144 C76.1 284.2 94.2 275.1 106.3 272.9 C118.4 270.6 130.6 271.7 142.7 272.9 C154.8 274.0 166.9 278.5 179.0 279.6 C191.1 280.8 203.2 278.5 215.3 279.6 C227.4 280.8 239.6 288.7 251.7 286.4 C263.8 284.2 275.9 268.3 288.0 266.1 C300.1 263.8 312.2 267.2 324.3 272.9 C336.4 278.5 348.6 297.7 360.7 300.0 C372.8 300.0 384.9 286.4 397.0 286.4 C409.1 286.4 421.2 300.0 433.3 300.0 C445.4 298.9 457.6 281.9 469.7 279.6 C481.8 277.4 493.9 293.2 506.0 286.4 C518.1 279.6 530.2 255.9 542.3 238.9 C554.4 222.0 566.6 174.5 578.7 184.6 C590.8 194.8 602.9 280.8 615.0 300.0 C627.1 300.0 639.2 300.0 651.3 300.0 C663.4 276.3 675.6 174.5 687.7 157.5 C699.8 140.5 711.9 177.9 724.0 198.2 C736.1 218.6 748.2 271.7 760.3 279.6 C772.4 287.6 784.6 250.2 796.7 245.7 C808.8 241.2 820.9 248.0 833.0 252.5 C845.1 257.0 857.2 269.5 869.3 272.9 C881.4 276.3 893.6 274.0 905.7 272.9 C917.8 271.7 929.9 269.5 942.0 266.1 C954.1 262.7 966.2 246.8 978.3 252.5 C990.4 258.2 1002.6 292.1 1014.7 300.0 C1026.8 300.0 1038.9 300.0 1051.0 300.0 C1063.1 300.0 1075.2 300.0 1087.3 300.0 C1099.4 298.9 1111.6 293.2 1123.7 293.2 C1135.8 293.2 1153.9 298.9 1160.0 300.0" stroke="url(#stroke)" stroke-width="3.5" stroke-linecap="round" filter="url(#glow)"/>
 </g>
 <circle cx="70" cy="286.42857142857144" r="0" fill="#0a0e1a" stroke="#8b5cf6" stroke-width="2.5">
       <animate attributeName="r" values="0;5;4" keyTimes="0;.6;1" dur=".45s" begin="0.30s" fill="freeze"/></circle>
-<circle cx="106.33333333333334" cy="286.42857142857144" r="0" fill="#0a0e1a" stroke="#8b5cf6" stroke-width="2.5">
+<circle cx="106.33333333333334" cy="272.85714285714283" r="0" fill="#0a0e1a" stroke="#8b5cf6" stroke-width="2.5">
       <animate attributeName="r" values="0;5;4" keyTimes="0;.6;1" dur=".45s" begin="0.38s" fill="freeze"/></circle>
 <circle cx="142.66666666666669" cy="272.85714285714283" r="0" fill="#0a0e1a" stroke="#8b5cf6" stroke-width="2.5">
       <animate attributeName="r" values="0;5;4" keyTimes="0;.6;1" dur=".45s" begin="0.46s" fill="freeze"/></circle>
-<circle cx="179" cy="272.85714285714283" r="0" fill="#0a0e1a" stroke="#8b5cf6" stroke-width="2.5">
+<circle cx="179" cy="279.64285714285717" r="0" fill="#0a0e1a" stroke="#8b5cf6" stroke-width="2.5">
       <animate attributeName="r" values="0;5;4" keyTimes="0;.6;1" dur=".45s" begin="0.54s" fill="freeze"/></circle>
 <circle cx="215.33333333333334" cy="279.64285714285717" r="0" fill="#0a0e1a" stroke="#8b5cf6" stroke-width="2.5">
       <animate attributeName="r" values="0;5;4" keyTimes="0;.6;1" dur=".45s" begin="0.62s" fill="freeze"/></circle>
-<circle cx="251.66666666666666" cy="279.64285714285717" r="0" fill="#0a0e1a" stroke="#8b5cf6" stroke-width="2.5">
+<circle cx="251.66666666666666" cy="286.42857142857144" r="0" fill="#0a0e1a" stroke="#8b5cf6" stroke-width="2.5">
       <animate attributeName="r" values="0;5;4" keyTimes="0;.6;1" dur=".45s" begin="0.70s" fill="freeze"/></circle>
-<circle cx="288" cy="286.42857142857144" r="0" fill="#0a0e1a" stroke="#8b5cf6" stroke-width="2.5">
+<circle cx="288" cy="266.07142857142856" r="0" fill="#0a0e1a" stroke="#8b5cf6" stroke-width="2.5">
       <animate attributeName="r" values="0;5;4" keyTimes="0;.6;1" dur=".45s" begin="0.78s" fill="freeze"/></circle>
-<circle cx="324.33333333333337" cy="266.07142857142856" r="0" fill="#0a0e1a" stroke="#8b5cf6" stroke-width="2.5">
+<circle cx="324.33333333333337" cy="272.85714285714283" r="0" fill="#0a0e1a" stroke="#8b5cf6" stroke-width="2.5">
       <animate attributeName="r" values="0;5;4" keyTimes="0;.6;1" dur=".45s" begin="0.86s" fill="freeze"/></circle>
-<circle cx="360.6666666666667" cy="272.85714285714283" r="0" fill="#0a0e1a" stroke="#8b5cf6" stroke-width="2.5">
+<circle cx="360.6666666666667" cy="300" r="0" fill="#0a0e1a" stroke="#8b5cf6" stroke-width="2.5">
       <animate attributeName="r" values="0;5;4" keyTimes="0;.6;1" dur=".45s" begin="0.94s" fill="freeze"/></circle>
-<circle cx="397" cy="300" r="0" fill="#0a0e1a" stroke="#8b5cf6" stroke-width="2.5">
+<circle cx="397" cy="286.42857142857144" r="0" fill="#0a0e1a" stroke="#8b5cf6" stroke-width="2.5">
       <animate attributeName="r" values="0;5;4" keyTimes="0;.6;1" dur=".45s" begin="1.02s" fill="freeze"/></circle>
-<circle cx="433.3333333333333" cy="286.42857142857144" r="0" fill="#0a0e1a" stroke="#8b5cf6" stroke-width="2.5">
+<circle cx="433.3333333333333" cy="300" r="0" fill="#0a0e1a" stroke="#8b5cf6" stroke-width="2.5">
       <animate attributeName="r" values="0;5;4" keyTimes="0;.6;1" dur=".45s" begin="1.10s" fill="freeze"/></circle>
-<circle cx="469.6666666666667" cy="300" r="0" fill="#0a0e1a" stroke="#8b5cf6" stroke-width="2.5">
+<circle cx="469.6666666666667" cy="279.64285714285717" r="0" fill="#0a0e1a" stroke="#8b5cf6" stroke-width="2.5">
       <animate attributeName="r" values="0;5;4" keyTimes="0;.6;1" dur=".45s" begin="1.18s" fill="freeze"/></circle>
-<circle cx="506" cy="279.64285714285717" r="0" fill="#0a0e1a" stroke="#8b5cf6" stroke-width="2.5">
+<circle cx="506" cy="286.42857142857144" r="0" fill="#0a0e1a" stroke="#8b5cf6" stroke-width="2.5">
       <animate attributeName="r" values="0;5;4" keyTimes="0;.6;1" dur=".45s" begin="1.26s" fill="freeze"/></circle>
-<circle cx="542.3333333333333" cy="286.42857142857144" r="0" fill="#0a0e1a" stroke="#8b5cf6" stroke-width="2.5">
+<circle cx="542.3333333333333" cy="238.92857142857142" r="0" fill="#0a0e1a" stroke="#8b5cf6" stroke-width="2.5">
       <animate attributeName="r" values="0;5;4" keyTimes="0;.6;1" dur=".45s" begin="1.34s" fill="freeze"/></circle>
-<circle cx="578.6666666666667" cy="238.92857142857142" r="0" fill="#0a0e1a" stroke="#8b5cf6" stroke-width="2.5">
+<circle cx="578.6666666666667" cy="184.64285714285717" r="0" fill="#0a0e1a" stroke="#8b5cf6" stroke-width="2.5">
       <animate attributeName="r" values="0;5;4" keyTimes="0;.6;1" dur=".45s" begin="1.42s" fill="freeze"/></circle>
-<circle cx="615" cy="184.64285714285717" r="0" fill="#0a0e1a" stroke="#8b5cf6" stroke-width="2.5">
+<circle cx="615" cy="300" r="0" fill="#0a0e1a" stroke="#8b5cf6" stroke-width="2.5">
       <animate attributeName="r" values="0;5;4" keyTimes="0;.6;1" dur=".45s" begin="1.50s" fill="freeze"/></circle>
 <circle cx="651.3333333333334" cy="300" r="0" fill="#0a0e1a" stroke="#8b5cf6" stroke-width="2.5">
       <animate attributeName="r" values="0;5;4" keyTimes="0;.6;1" dur=".45s" begin="1.58s" fill="freeze"/></circle>
-<circle cx="687.6666666666666" cy="300" r="0" fill="#0a0e1a" stroke="#8b5cf6" stroke-width="2.5">
-      <animate attributeName="r" values="0;5;4" keyTimes="0;.6;1" dur=".45s" begin="1.66s" fill="freeze"/></circle>
-<circle cx="724" cy="157.5" r="0" fill="#0a0e1a" stroke="#f472b6" stroke-width="2.5">
-      <animate attributeName="r" values="0;7;6" keyTimes="0;.6;1" dur=".45s" begin="1.74s" fill="freeze"/></circle>
-<circle cx="760.3333333333334" cy="198.21428571428572" r="0" fill="#0a0e1a" stroke="#8b5cf6" stroke-width="2.5">
+<circle cx="687.6666666666666" cy="157.5" r="0" fill="#0a0e1a" stroke="#f472b6" stroke-width="2.5">
+      <animate attributeName="r" values="0;7;6" keyTimes="0;.6;1" dur=".45s" begin="1.66s" fill="freeze"/></circle>
+<circle cx="724" cy="198.21428571428572" r="0" fill="#0a0e1a" stroke="#8b5cf6" stroke-width="2.5">
+      <animate attributeName="r" values="0;5;4" keyTimes="0;.6;1" dur=".45s" begin="1.74s" fill="freeze"/></circle>
+<circle cx="760.3333333333334" cy="279.64285714285717" r="0" fill="#0a0e1a" stroke="#8b5cf6" stroke-width="2.5">
       <animate attributeName="r" values="0;5;4" keyTimes="0;.6;1" dur=".45s" begin="1.82s" fill="freeze"/></circle>
-<circle cx="796.6666666666666" cy="279.64285714285717" r="0" fill="#0a0e1a" stroke="#8b5cf6" stroke-width="2.5">
+<circle cx="796.6666666666666" cy="245.71428571428572" r="0" fill="#0a0e1a" stroke="#8b5cf6" stroke-width="2.5">
       <animate attributeName="r" values="0;5;4" keyTimes="0;.6;1" dur=".45s" begin="1.90s" fill="freeze"/></circle>
-<circle cx="833" cy="245.71428571428572" r="0" fill="#0a0e1a" stroke="#8b5cf6" stroke-width="2.5">
+<circle cx="833" cy="252.5" r="0" fill="#0a0e1a" stroke="#8b5cf6" stroke-width="2.5">
       <animate attributeName="r" values="0;5;4" keyTimes="0;.6;1" dur=".45s" begin="1.98s" fill="freeze"/></circle>
-<circle cx="869.3333333333334" cy="252.5" r="0" fill="#0a0e1a" stroke="#8b5cf6" stroke-width="2.5">
+<circle cx="869.3333333333334" cy="272.85714285714283" r="0" fill="#0a0e1a" stroke="#8b5cf6" stroke-width="2.5">
       <animate attributeName="r" values="0;5;4" keyTimes="0;.6;1" dur=".45s" begin="2.06s" fill="freeze"/></circle>
 <circle cx="905.6666666666666" cy="272.85714285714283" r="0" fill="#0a0e1a" stroke="#8b5cf6" stroke-width="2.5">
       <animate attributeName="r" values="0;5;4" keyTimes="0;.6;1" dur=".45s" begin="2.14s" fill="freeze"/></circle>
-<circle cx="942" cy="272.85714285714283" r="0" fill="#0a0e1a" stroke="#8b5cf6" stroke-width="2.5">
+<circle cx="942" cy="266.07142857142856" r="0" fill="#0a0e1a" stroke="#8b5cf6" stroke-width="2.5">
       <animate attributeName="r" values="0;5;4" keyTimes="0;.6;1" dur=".45s" begin="2.22s" fill="freeze"/></circle>
-<circle cx="978.3333333333334" cy="266.07142857142856" r="0" fill="#0a0e1a" stroke="#8b5cf6" stroke-width="2.5">
+<circle cx="978.3333333333334" cy="252.5" r="0" fill="#0a0e1a" stroke="#8b5cf6" stroke-width="2.5">
       <animate attributeName="r" values="0;5;4" keyTimes="0;.6;1" dur=".45s" begin="2.30s" fill="freeze"/></circle>
-<circle cx="1014.6666666666666" cy="252.5" r="0" fill="#0a0e1a" stroke="#8b5cf6" stroke-width="2.5">
+<circle cx="1014.6666666666666" cy="300" r="0" fill="#0a0e1a" stroke="#8b5cf6" stroke-width="2.5">
       <animate attributeName="r" values="0;5;4" keyTimes="0;.6;1" dur=".45s" begin="2.38s" fill="freeze"/></circle>
 <circle cx="1051" cy="300" r="0" fill="#0a0e1a" stroke="#8b5cf6" stroke-width="2.5">
       <animate attributeName="r" values="0;5;4" keyTimes="0;.6;1" dur=".45s" begin="2.46s" fill="freeze"/></circle>
 <circle cx="1087.3333333333335" cy="300" r="0" fill="#0a0e1a" stroke="#8b5cf6" stroke-width="2.5">
       <animate attributeName="r" values="0;5;4" keyTimes="0;.6;1" dur=".45s" begin="2.54s" fill="freeze"/></circle>
-<circle cx="1123.6666666666667" cy="300" r="0" fill="#0a0e1a" stroke="#8b5cf6" stroke-width="2.5">
+<circle cx="1123.6666666666667" cy="293.2142857142857" r="0" fill="#0a0e1a" stroke="#8b5cf6" stroke-width="2.5">
       <animate attributeName="r" values="0;5;4" keyTimes="0;.6;1" dur=".45s" begin="2.62s" fill="freeze"/></circle>
 <circle cx="1160" cy="300" r="0" fill="#0a0e1a" stroke="#8b5cf6" stroke-width="2.5">
       <animate attributeName="r" values="0;5;4" keyTimes="0;.6;1" dur=".45s" begin="2.70s" fill="freeze"/></circle>
 <g opacity="0"><animate attributeName="opacity" values="0;1" dur=".4s" begin="2.9s" fill="freeze"/>
-  <rect x="658" y="107.5" width="132" height="30" rx="8" fill="#f472b6" fill-opacity=".14" stroke="#f472b6" stroke-opacity=".6"/>
-  <text x="724" y="127.5" text-anchor="middle" class="mono" font-size="11.5" font-weight="700" fill="#f472b6">best: 21 · Dec 13</text>
+  <rect x="621.6666666666666" y="107.5" width="132" height="30" rx="8" fill="#f472b6" fill-opacity=".14" stroke="#f472b6" stroke-opacity=".6"/>
+  <text x="687.6666666666666" y="127.5" text-anchor="middle" class="mono" font-size="11.5" font-weight="700" fill="#f472b6">best: 21 · Dec 13</text>
 </g>
 <circle r="5" fill="#ffffff" filter="url(#glow)" opacity="0">
   <animate attributeName="opacity" values="0;1" dur=".3s" begin="2.8s" fill="freeze"/>
-  <animateMotion path="M70 286.42857142857144 C76.1 286.4 94.2 288.7 106.3 286.4 C118.4 284.2 130.6 275.1 142.7 272.9 C154.8 270.6 166.9 271.7 179.0 272.9 C191.1 274.0 203.2 278.5 215.3 279.6 C227.4 280.8 239.6 278.5 251.7 279.6 C263.8 280.8 275.9 288.7 288.0 286.4 C300.1 284.2 312.2 268.3 324.3 266.1 C336.4 263.8 348.6 267.2 360.7 272.9 C372.8 278.5 384.9 297.7 397.0 300.0 C409.1 300.0 421.2 286.4 433.3 286.4 C445.4 286.4 457.6 300.0 469.7 300.0 C481.8 298.9 493.9 281.9 506.0 279.6 C518.1 277.4 530.2 293.2 542.3 286.4 C554.4 279.6 566.6 255.9 578.7 238.9 C590.8 222.0 602.9 174.5 615.0 184.6 C627.1 194.8 639.2 280.8 651.3 300.0 C663.4 300.0 675.6 300.0 687.7 300.0 C699.8 276.3 711.9 174.5 724.0 157.5 C736.1 140.5 748.2 177.9 760.3 198.2 C772.4 218.6 784.6 271.7 796.7 279.6 C808.8 287.6 820.9 250.2 833.0 245.7 C845.1 241.2 857.2 248.0 869.3 252.5 C881.4 257.0 893.6 269.5 905.7 272.9 C917.8 276.3 929.9 274.0 942.0 272.9 C954.1 271.7 966.2 269.5 978.3 266.1 C990.4 262.7 1002.6 246.8 1014.7 252.5 C1026.8 258.2 1038.9 292.1 1051.0 300.0 C1063.1 300.0 1075.2 300.0 1087.3 300.0 C1099.4 300.0 1111.6 300.0 1123.7 300.0 C1135.8 300.0 1153.9 300.0 1160.0 300.0" dur="6s" begin="2.8s" repeatCount="indefinite"/>
+  <animateMotion path="M70 286.42857142857144 C76.1 284.2 94.2 275.1 106.3 272.9 C118.4 270.6 130.6 271.7 142.7 272.9 C154.8 274.0 166.9 278.5 179.0 279.6 C191.1 280.8 203.2 278.5 215.3 279.6 C227.4 280.8 239.6 288.7 251.7 286.4 C263.8 284.2 275.9 268.3 288.0 266.1 C300.1 263.8 312.2 267.2 324.3 272.9 C336.4 278.5 348.6 297.7 360.7 300.0 C372.8 300.0 384.9 286.4 397.0 286.4 C409.1 286.4 421.2 300.0 433.3 300.0 C445.4 298.9 457.6 281.9 469.7 279.6 C481.8 277.4 493.9 293.2 506.0 286.4 C518.1 279.6 530.2 255.9 542.3 238.9 C554.4 222.0 566.6 174.5 578.7 184.6 C590.8 194.8 602.9 280.8 615.0 300.0 C627.1 300.0 639.2 300.0 651.3 300.0 C663.4 276.3 675.6 174.5 687.7 157.5 C699.8 140.5 711.9 177.9 724.0 198.2 C736.1 218.6 748.2 271.7 760.3 279.6 C772.4 287.6 784.6 250.2 796.7 245.7 C808.8 241.2 820.9 248.0 833.0 252.5 C845.1 257.0 857.2 269.5 869.3 272.9 C881.4 276.3 893.6 274.0 905.7 272.9 C917.8 271.7 929.9 269.5 942.0 266.1 C954.1 262.7 966.2 246.8 978.3 252.5 C990.4 258.2 1002.6 292.1 1014.7 300.0 C1026.8 300.0 1038.9 300.0 1051.0 300.0 C1063.1 300.0 1075.2 300.0 1087.3 300.0 C1099.4 298.9 1111.6 293.2 1123.7 293.2 C1135.8 293.2 1153.9 298.9 1160.0 300.0" dur="6s" begin="2.8s" repeatCount="indefinite"/>
 </circle>
 </svg>
